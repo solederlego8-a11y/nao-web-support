@@ -84,6 +84,36 @@
 .bubble.q{background:#dff0e8;margin-left:auto}
 .bubble.a{background:#fff;border:1px solid var(--line);margin-bottom:0}
 .fig-cap{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+/* LP v3 再調整（2026-12-02）: 横幅の統一とスマホ最適化。文言・価格・導線は変更なし */
+/* PC: ヒーロー1120px／セクション840px／フッター1120pxとバラバラだった幅を、セクション基準の考え方で960pxに統一 */
+.lp2 section .wrap{max-width:960px}
+.lp2 .hero .wrap{max-width:960px}
+.lp2 footer .wrap{max-width:960px}
+/* 総額の図：金額（b要素）の途中改行を防ぐ */
+.lp2 .fig-total .eq b{white-space:nowrap}
+/* 支払い比較バー：0円プラン側のバーが小さな四角に見えないよう最小幅を確保 */
+.lp2 .fig-pay .bar.teal{min-width:52px}
+@media (min-width:641px){.img-band{height:260px}}
+@media (max-width:640px){
+  .lp2 .hero .wrap{padding:60px 20px 56px}
+  .lp2 section .wrap,.lp2 footer .wrap{padding-left:20px;padding-right:20px}
+  .lp2 section{padding:40px 0}
+  .eyebrow{letter-spacing:.14em;font-size:11.5px}
+  .hero-cta{flex-direction:column}
+  .hero-cta .btn{text-align:center}
+  .lp2 table.fee{font-size:14.5px}
+  .lp2 table.fee th,.lp2 table.fee td{padding:13px 14px}
+  .lp2 table.fee3{font-size:13.5px}
+  .lp2 table.fee3 th,.lp2 table.fee3 td{padding:12px 10px}
+  .lp2 table.fee3 th:first-child{width:24%}
+  .lp2 table.fee3 th:nth-child(2){width:44%}
+  .lp2 .cta-band .btn{width:100%;font-size:16px;padding:15px 20px}
+  .lp2 .plan{padding:26px 22px}
+  .fig-pay{padding:20px 16px}
+  .fig-total{padding:24px 16px}
+  .ai-mock{padding:18px 16px}
+  .img-band{height:180px;margin-top:22px}
+}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
