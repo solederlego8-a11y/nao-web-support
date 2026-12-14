@@ -1,16 +1,20 @@
-# 中小企業のホームページ・EC・SNS運用支援｜nao
+# nao WEB SUPPORT
 
-## Pages
-- [中小企業のホームページ・EC・SNS運用支援｜nao](https://solederlego8-a11y.github.io/nao-web-support/)
-- [BtoB中小向け｜建設・製造・設備のHP制作とSNS運用｜nao](https://solederlego8-a11y.github.io/nao-web-support/b2b/)
-- [店舗・EC向け｜ECサイト制作とSNS運用｜nao](https://solederlego8-a11y.github.io/nao-web-support/shop-ec/)
-- [SNS運用代行「Socialt」｜止まったSNSの再開専門｜nao](https://solederlego8-a11y.github.io/nao-web-support/sns/)
-- [制作費0円ホームページ｜月9,800円からの保守プラン｜nao](https://solederlego8-a11y.github.io/nao-web-support/free-web/)
-- [ブログ｜中小企業のウェブ運用ノウハウ｜nao](https://solederlego8-a11y.github.io/nao-web-support/blog/)
-- [中小企業のホームページ制作費用｜見積もりで確認すべき内訳と追加費用の出どころ](https://solederlego8-a11y.github.io/nao-web-support/blog/homepage-mitsumori-naiyo-kakunin/)
-- [ホームページを更新できない会社が、まず直す3か所｜ブログ｜nao](https://solederlego8-a11y.github.io/nao-web-support/blog/homepage-3points/)
-- [ECサイト制作の費用と、BASE／Shopifyの選び分け｜ブログ｜nao](https://solederlego8-a11y.github.io/nao-web-support/blog/ec-ryokin-base-shopify/)
-- [ホームページ制作の費用相場｜店舗・小規模事業者が総額で比べる方法｜ブログ｜nao](https://solederlego8-a11y.github.io/nao-web-support/blog/homepage-hiyou-souba/)
-- [中小企業のホームページ制作、失敗しない選び方と費用相場｜ブログ｜nao](https://solederlego8-a11y.github.io/nao-web-support/blog/homepage-seisaku-chusho/)
-- [止まったInstagramを再開する前に｜BtoB中小企業が月8投稿で続ける設計｜ブログ｜nao](https://solederlego8-a11y.github.io/nao-web-support/blog/instagram-saikai-sekkei/)
-- [ホームページを作っても問い合わせが来ない会社の共通点｜導線・CTA・計測の3点検｜ブログ｜nao](https://solederlego8-a11y.github.io/nao-web-support/blog/homepage-toiawase-konai-genin/)
+> 中小企業向けのホームページ・EC・SNS運用支援。止まったホームページ・SNS・ネットショップを動かし直す制作＋月額運用支援で、まずは無料診断（HP・EC・SNSのURLを送ると、直す順番を1枚にまとめて48時間以内に返信）から始める。制作はLP5万円〜／HP9.8万円〜／EC14.8万円〜、月額運用は2万円〜。制作費0円・月9,800円からの保守プランもある。最低契約3ヶ月・違約金なし、解約してもサイトはお客様のものとして残る。
+
+## 主要ページ
+
+- [トップ・無料診断](https://solederlego8-a11y.github.io/nao-web-support/): サービス概要・料金・無料診断フォーム
+- [制作費0円ホームページ](https://solederlego8-a11y.github.io/nao-web-support/free-web/): 月9,800円からの保守プラン
+- [BtoB中小向け](https://solederlego8-a11y.github.io/nao-web-support/b2b/): 建設・製造・設備のHP制作とSNS運用
+- [店舗・EC向け](https://solederlego8-a11y.github.io/nao-web-support/shop-ec/): ECサイト制作とSNS運用
+- [SNS運用代行「Socialt」](https://solederlego8-a11y.github.io/nao-web-support/sns/): 止まったSNSの再開専門
+- [ブログ](https://solederlego8-a11y.github.io/nao-web-support/blog/): 中小企業のウェブ運用ノウハウ
+
+## 料金（税別）
+
+- 無料診断: 0円（1枚・48時間以内）
+- 制作: LP 50,000円〜／ホームページ 98,000円〜／EC 148,000円〜
+- 月額運用: 20,000円〜（3段階）
+- 制作費0円プラン: 制作費0円＋月額保守9,800円〜
+- 公式LINE導線構築: モニター98,000円／通常148,000円
