@@ -6,9 +6,8 @@
 <title>中小企業のホームページ・EC・SNS運用支援｜nao WEB SUPPORT</title>
 <meta name="description" content="止まったホームページ・SNS・ネットショップを動かし直す、中小企業向けの制作＋月額運用支援。ホームページ制作9.8万円〜、月額運用2万円〜。最低契約3ヶ月・違約金なし、解約してもサイトはお客様のものとして残ります。まずは無料診断（1枚・48時間以内）から。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/img.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="canonical" href="https://solederlego8-a11y.github.io/nao-web-support/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
@@ -92,9 +91,191 @@
   ]
 }
 </script>
-<style>@media (max-width:768px){.sticky-diag{display:flex!important}body{padding-bottom:64px}}
-.sticky-diag{display:none;position:fixed;left:0;right:0;bottom:0;z-index:999;background:#111;color:#fff;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;box-shadow:0 -2px 12px rgba(0,0,0,.25)}
-.sticky-diag p{margin:0;font-size:13px;line-height:1.4}.sticky-diag a{background:#c9a227;color:#111;font-weight:700;text-decoration:none;padding:10px 14px;border-radius:999px;white-space:nowrap;font-size:14px}</style>
+<style>
+:root{
+  --paper:#f7f5ef; --sheet:#fffdf8; --ink:#17242f; --ink-soft:#43525e;
+  --navy:#0b1f35; --accent:#0e7c6f; --line:#d8d2c4; --line-dark:#b9b09a;
+  --font-body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;
+  --font-display:"Shippori Mincho","Hiragino Mincho ProN",serif;
+  --font-num:"Archivo","Zen Kaku Gothic New",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+a:hover{text-decoration:underline}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.num{font-family:var(--font-num)}
+/* header */
+header{border-bottom:2px solid var(--navy);background:var(--paper)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.brand{font-weight:900;font-size:19px;color:var(--navy);letter-spacing:.02em;text-decoration:none}
+.brand small{display:block;font-weight:500;font-size:11px;color:var(--ink-soft);letter-spacing:.14em}
+nav{display:flex;gap:26px;font-size:14px;font-weight:500}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--navy);color:#fff;font-weight:700;padding:12px 26px;text-decoration:none;font-size:15px;border:none;cursor:pointer;font-family:inherit}
+.btn:hover{text-decoration:underline}
+.btn.light{background:var(--sheet);color:var(--navy)}
+/* hero */
+.hero{padding:72px 0 64px;border-bottom:1px solid var(--line-dark)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:start}
+.hero .doc-line{font-size:13px;letter-spacing:.16em;color:var(--ink-soft);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:30px;display:flex;justify-content:space-between}
+h1{font-family:var(--font-display);font-weight:700;font-size:44px;line-height:1.45;color:var(--navy);margin-bottom:26px}
+h1 .u{box-shadow:inset 0 -0.42em 0 rgba(14,124,111,.22)}
+.hero .lead{font-size:17px;color:var(--ink-soft);margin-bottom:34px;max-width:34em}
+.facts{border-top:2px solid var(--navy)}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.facts dt{color:var(--ink-soft)}
+.facts dd{font-weight:700;color:var(--navy);white-space:nowrap}
+.hero-cta{margin-top:30px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.hero-cta .note{font-size:13px;color:var(--ink-soft)}
+.hero-cta .sub{font-weight:700;font-size:15px}
+.definition{font-size:13.5px;color:var(--ink-soft);border-left:3px solid var(--accent);padding-left:14px;margin-top:28px;line-height:1.8}
+.definition b{color:var(--navy)}
+/* diagnosis sheet */
+.sheet{background:var(--sheet);border:1px solid var(--line-dark);padding:28px 30px 22px}
+.sheet h2{font-family:var(--font-display);font-size:20px;color:var(--navy);padding-bottom:12px;border-bottom:2px solid var(--navy);display:flex;justify-content:space-between;align-items:baseline}
+.sheet h2 span{font-family:var(--font-num);font-size:12px;letter-spacing:.14em;color:var(--ink-soft)}
+.sheet ul{list-style:none}
+.sheet li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dotted var(--line-dark);font-size:14.5px}
+.sheet li b{font-weight:500}
+.sheet .st{font-family:var(--font-num);font-size:12px;letter-spacing:.08em;color:var(--accent);white-space:nowrap;padding-top:3px}
+.sheet p{font-size:12.5px;color:var(--ink-soft);margin-top:14px;line-height:1.7}
+/* sections with margin label */
+section{padding:64px 0;border-bottom:1px solid var(--line-dark)}
+.sec-grid{display:grid;grid-template-columns:170px 1fr;gap:48px}
+.sec-label{font-family:var(--font-num);font-size:13px;letter-spacing:.18em;color:var(--ink-soft)}
+.sec-label b{display:block;font-family:var(--font-display);font-size:26px;letter-spacing:0;color:var(--navy);margin-top:6px}
+h2.sec-title{font-family:var(--font-display);font-weight:700;font-size:30px;line-height:1.5;color:var(--navy);margin-bottom:16px}
+.sec-intro{color:var(--ink-soft);margin-bottom:36px;max-width:40em}
+/* entrance */
+.entrances{display:grid;grid-template-columns:1fr 1fr}
+.entrance{padding:6px 36px 6px 0}
+.entrance + .entrance{border-left:1px solid var(--line);padding-left:36px;padding-right:0}
+.entrance .tag{font-family:var(--font-num);font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--accent)}
+.entrance h3{font-size:19px;font-weight:900;color:var(--navy);margin:6px 0 10px}
+.entrance p{color:var(--ink-soft);font-size:15px;margin-bottom:12px}
+.entrance ul{list-style:none;font-size:14.5px;color:var(--ink-soft);margin-bottom:14px}
+.entrance li{padding:6px 0;border-bottom:1px dotted var(--line)}
+.entrance .go{font-weight:700;font-size:14.5px}
+/* problems */
+.pains{list-style:none;border-top:2px solid var(--navy)}
+.pains li{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;padding:16px 2px;border-bottom:1px solid var(--line)}
+.pains b{font-weight:700;color:var(--navy)}
+.pains span{color:var(--ink-soft);font-size:15px}
+/* services ledger */
+.ledger{border-top:2px solid var(--navy)}
+.ledger .row{display:grid;grid-template-columns:52px 1fr auto;gap:20px;padding:20px 2px;border-bottom:1px solid var(--line);align-items:baseline}
+.ledger .no{font-family:var(--font-num);font-weight:700;color:var(--accent);font-size:15px}
+.ledger h3{font-size:17.5px;font-weight:900;color:var(--navy);margin-bottom:4px}
+.ledger p{color:var(--ink-soft);font-size:14.5px;line-height:1.75}
+.ledger .amt{font-weight:900;color:var(--navy);white-space:nowrap;font-size:15.5px;text-align:right}
+.ledger .amt small{display:block;font-weight:500;color:var(--ink-soft);font-size:12px}
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.why .item{border-top:1px solid var(--line);padding:20px 0}
+.why .item .no{font-family:var(--font-num);font-weight:700;color:var(--accent);font-size:14px}
+.why h3{font-size:17px;font-weight:900;color:var(--navy);margin:4px 0 6px}
+.why p{color:var(--ink-soft);font-size:14.5px}
+/* pricing */
+table.fee{width:100%;border-collapse:collapse;border-top:2px solid var(--navy);margin-bottom:44px;font-size:15px}
+table.fee th,table.fee td{padding:13px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.fee th{font-weight:900;color:var(--navy);white-space:nowrap;width:24%}
+table.fee td.price{font-weight:900;color:var(--navy);white-space:nowrap;width:22%}
+table.fee td{color:var(--ink-soft)}
+table.fee td a{font-size:13.5px;font-weight:700}
+.plans{display:grid;grid-template-columns:1fr 1fr 1fr}
+.plan{padding:4px 30px}
+.plan:first-child{padding-left:0}
+.plan + .plan{border-left:1px solid var(--line)}
+.plan .tag{display:inline-block;font-size:12px;font-weight:900;color:var(--accent);letter-spacing:.12em;margin-bottom:8px}
+.plan h3{font-family:var(--font-display);font-size:21px;color:var(--navy)}
+.plan .p{font-family:var(--font-num);font-weight:700;font-size:24px;color:var(--navy);margin:8px 0 14px}
+.plan .p small{font-family:var(--font-body);font-size:12.5px;font-weight:500;color:var(--ink-soft)}
+.plan ul{list-style:none;font-size:14.5px;color:var(--ink-soft)}
+.plan li{padding:7px 0;border-bottom:1px dotted var(--line)}
+.plan .plan-cta{margin-top:18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.plan .plan-cta .btn{padding:10px 20px;font-size:14px}
+.plan .plan-cta .apply{font-size:14px;font-weight:700}
+.total{border:1.5px solid var(--navy);padding:20px 24px;margin-top:40px;font-size:15px;background:var(--sheet)}
+.total b{color:var(--navy)}
+.terms{font-size:13.5px;color:var(--ink-soft);margin-top:18px}
+.free-web-note{margin-top:22px;font-size:15px}
+.free-web-note a{font-weight:700}
+/* flow */
+.flow{list-style:none;border-top:2px solid var(--navy)}
+.flow li{display:grid;grid-template-columns:110px 1fr;gap:24px;padding:18px 2px;border-bottom:1px solid var(--line)}
+.flow .st{font-family:var(--font-num);font-weight:700;color:var(--accent);letter-spacing:.1em;font-size:14px;padding-top:4px}
+.flow h3{font-size:17px;font-weight:900;color:var(--navy);margin-bottom:4px}
+.flow p{color:var(--ink-soft);font-size:15px}
+.ai-note{border:1.5px solid var(--navy);background:var(--sheet);padding:22px 26px;margin-top:36px}
+.ai-note h3{font-family:var(--font-display);font-size:19px;color:var(--navy);margin-bottom:8px}
+.ai-note p{color:var(--ink-soft);font-size:14.5px}
+/* blog */
+.posts{border-top:2px solid var(--navy)}
+.post{display:grid;grid-template-columns:140px 120px 1fr;gap:20px;padding:18px 2px;border-bottom:1px solid var(--line);align-items:baseline;text-decoration:none;color:var(--ink)}
+.post .date{font-family:var(--font-num);font-size:13px;color:var(--ink-soft);white-space:nowrap}
+.post .cat{font-size:12px;font-weight:900;letter-spacing:.1em;color:var(--accent);white-space:nowrap}
+.post h3{font-size:16.5px;font-weight:900;color:var(--navy)}
+.post .soon{font-size:13px;color:var(--ink-soft)}
+.blog-more{margin-top:20px;font-weight:700}
+/* faq */
+.faq{border-top:2px solid var(--navy)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-weight:900;color:var(--navy);padding:18px 2px;font-size:16px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+.faq details[open ] summary::after{content:"－"}
+.faq .a{padding:0 2px 20px;color:var(--ink-soft);font-size:15px;max-width:46em}
+/* operator */
+.operator p{color:var(--ink-soft);max-width:44em;margin-bottom:18px}
+.operator ul{list-style:none;font-size:15px}
+.operator li{padding:8px 0;border-bottom:1px dotted var(--line);max-width:30em}
+/* final cta / diagnosis form */
+.final{background:var(--navy);color:#eef3f6;padding:72px 0}
+.final h2{font-family:var(--font-display);font-size:32px;line-height:1.5;margin-bottom:16px;color:#fff}
+.final p{color:#c3d2dd;max-width:42em;margin-bottom:30px}
+.final .form-wrap{max-width:720px}
+#diag-form label{display:block;font-weight:700;font-size:14.5px;color:#eef3f6;margin-bottom:6px}
+#diag-form label span{font-weight:500;font-size:12.5px;color:#9fb4c4}
+#diag-form input,#diag-form select,#diag-form textarea{width:100%;background:var(--sheet);color:var(--ink);border:1px solid var(--line-dark);padding:12px 14px;font-family:inherit;font-size:15px;margin-bottom:20px}
+#diag-form textarea{resize:vertical}
+#diag-form button{width:100%;padding:16px;font-size:17px;margin-top:4px}
+#form-status{margin-top:14px;font-size:14.5px;color:#fff}
+/* footer */
+footer{padding:44px 0 90px;font-size:13.5px;color:var(--ink-soft)}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer .brand-name{font-size:18px;font-weight:900;color:var(--navy)}
+footer h4{font-size:13px;font-weight:900;letter-spacing:.12em;color:var(--navy);margin-bottom:10px}
+footer .cols a{display:block;color:var(--ink-soft);text-decoration:none;padding:3px 0}
+footer .cols a:hover{text-decoration:underline;color:var(--accent)}
+footer .tokusho{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;font-size:12.5px;line-height:1.9}
+/* sticky diagnosis bar (mobile) */
+.sticky-diag{display:none;position:fixed;left:0;right:0;bottom:0;z-index:999;background:var(--navy);color:#fff;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}
+.sticky-diag p{margin:0;font-size:13px;line-height:1.4}
+.sticky-diag a{background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:10px 14px;white-space:nowrap;font-size:14px}
+@media (max-width:768px){.sticky-diag{display:flex}body{padding-bottom:64px}}
+@media (max-width:860px){
+  nav{display:none}
+  .hero{padding:44px 0}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  h1{font-size:32px}
+  .sec-grid{grid-template-columns:1fr;gap:18px}
+  section{padding:44px 0}
+  .entrances,.why,.plans{grid-template-columns:1fr}
+  .entrance + .entrance{border-left:none;border-top:1px solid var(--line);padding:20px 0 0;margin-top:20px}
+  .plan + .plan{border-left:none;border-top:1px solid var(--line);padding:22px 0 0;margin-top:22px}
+  .plan{padding:0}
+  .pains li{grid-template-columns:1fr}
+  .ledger .row{grid-template-columns:36px 1fr}
+  .ledger .amt{grid-column:2;text-align:left}
+  .flow li{grid-template-columns:1fr;gap:4px}
+  .post{grid-template-columns:1fr;gap:4px}
+  table.fee th,table.fee td.price{white-space:normal}
+  footer .cols{grid-template-columns:1fr;gap:24px}
+}
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-W02HK1VTYF"></script>
 <script>
@@ -105,216 +286,237 @@
 </script>
 </head>
 <body>
-<!-- BRAND: 屋号が決まったら .brand-name と title・運営者表記を差し替える -->
-<header class="site">
-  <div class="header-in">
-    <a class="brand" href="index.html"><span class="brand-mark">n</span><span><span class="brand-name">nao</span><span class="brand-sub">ホームページ・EC・SNS運用支援</span></span></a>
-    <button class="nav-toggle" aria-label="メニュー" aria-expanded="false">☰</button>
-    <nav class="main" aria-label="グローバルナビ">
-      <ul>
-        <li><a href="index.html">ホーム</a></li>
-        <li class="has-drop"><button type="button" aria-haspopup="true">サービス ▾</button>
-          <div class="drop">
-            <div class="drop-label">対象から選ぶ</div>
-            <a href="b2b/"><b>BtoB中小向け</b><span>建設・製造・設備 ― HPと採用SNSの立て直し</span></a>
-            <a href="shop-ec/"><b>店舗・EC向け</b><span>飲食・小売・美容・食品 ― 集客とネット販売</span></a>
-            <div class="drop-label">サービスから選ぶ</div>
-            <a href="sns/"><b>SNS運用代行「Socialt」</b><span>止まったSNSの再開と月8投稿からの運用</span></a>
-            <a href="index.html#services"><b>ホームページ制作・更新</b><span>制作9.8万円〜／更新は月額で代行</span></a>
-            <a href="shop-ec/#ec"><b>ECサイト制作</b><span>Shopify／BASE・商品登録20点まで込み</span></a>
-            <a href="blog/"><b>ブログ・記事制作</b><span>SEO／AI検索に拾われる記事を月2本</span></a>
-          </div>
-        </li>
-        <li><a href="index.html#pricing">料金</a></li>
-        <li><a href="blog/">ブログ</a></li>
-        <li><a href="index.html#flow">進め方</a></li>
-        <li><a href="index.html#faq">FAQ</a></li>
-        <li><a href="index.html#about">運営者</a></li>
-        <li class="header-cta"><a class="btn sm gold" href="index.html#diagnosis">無料診断</a></li>
-      </ul>
+<!-- BRAND: 屋号が決まったら .brand と title・運営者表記を差し替える -->
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="index.html">nao WEB SUPPORT<small>WEB PRODUCTION &amp; SNS OPERATION FOR SMBS</small></a>
+    <nav aria-label="グローバルナビ">
+      <a href="#services">できること</a><a href="#pricing">料金</a><a href="blog/">ブログ</a><a href="#flow">進め方</a><a href="#faq">よくある質問</a>
     </nav>
+    <a class="btn" href="#diagnosis">無料診断を受ける</a>
   </div>
 </header>
 
 <div class="hero">
-  <div class="bg img-hero"></div>
-  <div class="wrap">
-    <div class="eyebrow">Web Production &amp; SNS Operation for SMBs</div>
-    <h1>止まったホームページとSNSを、<br><em>月2万円から</em>動かし直します。</h1>
-    <p class="lead">作ったきり更新できないホームページ、半年止まったSNS、開いただけのネットショップ。制作から月々の運用まで、窓口ひとつで「止まらない状態」をつくります。</p>
-    <div class="hero-cta">
-      <a class="btn gold" href="#diagnosis">無料診断を受ける（48時間以内に返送）</a>
-      <a class="btn ghost" href="#pricing">料金を見る</a>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="doc-line"><span>中小企業向け／制作＋月額運用</span><span class="num">EST. 2026</span></div>
+      <h1>止まったホームページとSNSを、<span class="u">月2万円から</span>動かし直します。</h1>
+      <p class="lead">作ったきり更新できないホームページ、半年止まったSNS、開いただけのネットショップ。制作から月々の運用まで、窓口ひとつで「止まらない状態」をつくります。</p>
+      <dl class="facts">
+        <div><dt>ホームページ制作</dt><dd>98,000円〜（税別）</dd></div>
+        <div><dt>月額運用</dt><dd>20,000円〜（税別）</dd></div>
+        <div><dt>最低契約期間</dt><dd>3ヶ月・違約金なし</dd></div>
+        <div><dt>解約した場合</dt><dd>サイトはお客様のものとして残ります</dd></div>
+      </dl>
+      <div class="hero-cta">
+        <a class="btn" href="#diagnosis">無料診断を受ける</a>
+        <a class="sub" href="#pricing">料金を見る</a>
+        <span class="note">48時間以内にレポート1枚で返信。売り込みの電話はしません。</span>
+      </div>
+      <p class="definition"><b>このサービスの定義：</b>従業員の少ない中小企業・店舗のために、ホームページ／ECサイト／SNS／ブログをまとめて制作・運用し、「更新が止まらない状態」を月額で維持する支援サービスです。広告運用や大規模システム開発は扱いません。</p>
     </div>
-    <div class="chips">
-      <span class="chip">制作 <b>HP 9.8万円〜</b></span>
-      <span class="chip">月額運用 <b>2万円〜</b></span>
-      <span class="chip">最低契約 <b>3ヶ月・違約金なし</b></span>
-      <span class="chip"><b>解約してもサイトは残ります</b></span>
-    </div>
-    <div class="definition"><b>このサービスの定義：</b>従業員の少ない中小企業・店舗のために、ホームページ／ECサイト／SNS／ブログをまとめて制作・運用し、「更新が止まらない状態」を月額で維持する支援サービスです。広告運用や大規模システム開発は扱いません。</div>
-    <p class="img-note">※写真はイメージです</p>
+    <aside class="sheet" aria-label="無料診断レポートの見本">
+      <h2>無料診断レポート <span>SAMPLE</span></h2>
+      <ul>
+        <li><b>ホームページの最終更新日</b><span class="st">CHECK</span></li>
+        <li><b>スマホでの見え方・読み込み速度</b><span class="st">CHECK</span></li>
+        <li><b>料金・対象・FAQが文章で書かれているか</b><span class="st">CHECK</span></li>
+        <li><b>SNSの最終投稿とプロフィールの状態</b><span class="st">CHECK</span></li>
+        <li><b>問い合わせまでの導線（何クリックか）</b><span class="st">CHECK</span></li>
+        <li><b>直す順番と、やらなくていいこと</b><span class="st">REPORT</span></li>
+      </ul>
+      <p>これは診断レポートの様式の見本です。実際の診断では、あなたのサイトを実測した結果をこの形で1枚にまとめます。</p>
+    </aside>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <div class="center reveal"><div class="eyebrow">Entrance</div>
-    <h2>入口は2つ。お悩みの種類で選んでください</h2>
-    <p class="lead-c">どちらも受け皿は同じ「無料診断」です。状態を見て、必要なものだけを提案します。</p></div>
-    <div class="entrances">
-      <a class="entrance reveal" href="b2b/"><div class="thumb img-construction"><span class="tag">BtoB ― 建設・製造・設備</span></div>
-        <div class="body"><h3>会社の信用と採用のために</h3>
-        <p>取引先と求職者が最初に見るのは、ホームページとSNSです。古い・止まっている状態を、取引の目線で立て直します。</p>
-        <ul><li>ホームページの制作・リニューアルと月々の更新</li><li>採用に効くInstagramの運用再開</li><li>会社案内になるブログ・お知らせの継続発信</li></ul>
-        <span class="go">BtoB向けの詳細を見る →</span></div></a>
-      <a class="entrance shop reveal" href="shop-ec/"><div class="thumb img-shop"><span class="tag">SHOP / EC ― 店舗・小売・D2C</span></div>
-        <div class="body"><h3>来店とネット販売のために</h3>
-        <p>実店舗の集客と、ネットショップの売上。Googleマップ・Instagram・LINEとECを、ひとつの流れに組み直します。</p>
-        <ul><li>ECサイト制作（Shopify／BASE）と商品ページ作り</li><li>SNS運用代行「Socialt」で投稿を止めない</li><li>Googleビジネスプロフィール・LINE公式の整備</li></ul>
-        <span class="go">店舗・EC向けの詳細を見る →</span></div></a>
+<main>
+<section id="entrance">
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>01</b></div>
+    <div>
+      <h2 class="sec-title">入口は2つ。お悩みの種類で選んでください</h2>
+      <p class="sec-intro">どちらも受け皿は同じ「無料診断」です。状態を見て、必要なものだけを提案します。</p>
+      <div class="entrances">
+        <div class="entrance">
+          <span class="tag">BtoB ― 建設・製造・設備</span>
+          <h3>会社の信用と採用のために</h3>
+          <p>取引先と求職者が最初に見るのは、ホームページとSNSです。古い・止まっている状態を、取引の目線で立て直します。</p>
+          <ul><li>ホームページの制作・リニューアルと月々の更新</li><li>採用に効くInstagramの運用再開</li><li>会社案内になるブログ・お知らせの継続発信</li></ul>
+          <a class="go" href="b2b/">BtoB向けの詳細を見る →</a>
+        </div>
+        <div class="entrance">
+          <span class="tag">SHOP / EC ― 店舗・小売・D2C</span>
+          <h3>来店とネット販売のために</h3>
+          <p>実店舗の集客と、ネットショップの売上。Googleマップ・Instagram・LINEとECを、ひとつの流れに組み直します。</p>
+          <ul><li>ECサイト制作（Shopify／BASE）と商品ページ作り</li><li>SNS運用代行「Socialt」で投稿を止めない</li><li>Googleビジネスプロフィール・LINE公式の整備</li></ul>
+          <a class="go" href="shop-ec/">店舗・EC向けの詳細を見る →</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="white">
-  <div class="wrap">
-    <div class="eyebrow reveal">Problems</div>
-    <h2 class="reveal">こんな状態、ひとつでも当てはまりますか</h2>
-    <div class="pains">
-      <div class="pain reveal"><b>ホームページが5年以上そのまま</b><p>スマホで見づらい、情報が古い、直し方も頼み先も分からない。</p></div>
-      <div class="pain reveal"><b>SNSが止まっている</b><p>始めたものの担当が辞めた・忙しくなった。半年以上、投稿ゼロ。</p></div>
-      <div class="pain reveal"><b>ネットショップが眠っている</b><p>開設はしたけれど商品登録と更新が止まり、売上が立っていない。</p></div>
-      <div class="pain reveal"><b>制作会社に頼むと高い・遅い</b><p>見積もりが数十万円、修正のたびに追加料金と数週間の待ち時間。</p></div>
-      <div class="pain reveal"><b>AI検索で自社が出てこない</b><p>ChatGPTなどに聞いても自社が紹介されない。何を足せばいいか分からない。</p></div>
-      <div class="pain reveal"><b>社内にウェブ担当がいない</b><p>社長や店長が片手間で回していて、本業の時間を取られている。</p></div>
+<section>
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>02</b></div>
+    <div>
+      <h2 class="sec-title">こんな状態、ひとつでも当てはまりますか</h2>
+      <ul class="pains">
+        <li><b>ホームページが5年以上そのまま</b><span>スマホで見づらい、情報が古い、直し方も頼み先も分からない。</span></li>
+        <li><b>SNSが止まっている</b><span>始めたものの担当が辞めた・忙しくなった。半年以上、投稿ゼロ。</span></li>
+        <li><b>ネットショップが眠っている</b><span>開設はしたけれど商品登録と更新が止まり、売上が立っていない。</span></li>
+        <li><b>制作会社に頼むと高い・遅い</b><span>見積もりが数十万円、修正のたびに追加料金と数週間の待ち時間。</span></li>
+        <li><b>AI検索で自社が出てこない</b><span>ChatGPTなどに聞いても自社が紹介されない。何を足せばいいか分からない。</span></li>
+        <li><b>社内にウェブ担当がいない</b><span>社長や店長が片手間で回していて、本業の時間を取られている。</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <section id="services">
-  <div class="wrap">
-    <div class="eyebrow reveal">Services</div>
-    <h2 class="reveal">できること（料金の目安付き）</h2>
-    <p class="lead-c reveal">単品でも、組み合わせでも。月額プランの中に含めて「止まらない状態」を維持する形が基本です。</p>
-    <div class="services">
-      <div class="svc reveal"><div class="ic">🏠</div><h3>ホームページ制作・更新代行</h3><p>5ページまでの会社サイトをテンプレベースで制作。公開後のお知らせ・実績・採用情報の更新は月額で代行します。</p><div class="fee">98,000円〜 <small>制作（税別）</small></div></div>
-      <div class="svc reveal"><div class="ic">🛒</div><h3>ECサイト制作・商品ページ代行</h3><p>Shopify／BASEの開設、決済・配送設定、商品登録20点まで。売れている商品から、説明文と写真の見せ方を作り込みます。</p><div class="fee">148,000円〜 <small>制作（税別）</small></div></div>
-      <div class="svc reveal"><div class="ic">📱</div><h3>SNS運用代行「Socialt」</h3><p>止まったアカウントの再開専門。企画・文章・画像の整え・投稿・月次レポートまで、月8投稿から。</p><div class="fee">月20,000円〜 <small>月額（税別）</small></div></div>
-      <div class="svc reveal"><div class="ic">✍️</div><h3>ブログ・記事制作（SEO／AI検索対応）</h3><p>検索とAI検索の両方に拾われるよう、料金・対象・FAQを構造化した記事を月2本ペースで制作します。</p><div class="fee">月50,000円〜 <small>スタンダードに含む</small></div></div>
-      <div class="svc reveal"><div class="ic">💬</div><h3>公式LINE 導線構築</h3><p>HP・Instagramから来た人を逃がさず、無料診断・現地調査の予約と採用応募へつなぐ公式LINEの導線を設計・構築します。流れ設計書、ステップ配信の文章、リッチメニュー、登録特典の企画、L Messageの設定一式、実機での動作テスト済み納品まで。ツール月額は別途実費です。</p><div class="fee">モニター 98,000円／通常 148,000円 <small>制作（税別）</small></div></div>
-      <div class="svc reveal"><div class="ic">📍</div><h3>Googleマップ・LINE公式の整備</h3><p>店舗向け。ビジネスプロフィールの情報整備、投稿・口コミ返信、LINE公式の開設と配信文の作成を代行します。</p><div class="fee">月100,000円〜 <small>プレミアムに含む</small></div></div>
-      <div class="svc reveal"><div class="ic">📄</div><h3>LP（1ページ）制作</h3><p>採用、キャンペーン、商品ひとつなど、目的を絞った1ページ。文章作成込み、修正2回まで。</p><div class="fee">50,000円〜 <small>制作（税別）</small></div></div>
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>03</b></div>
+    <div>
+      <h2 class="sec-title">できること（料金の目安付き）</h2>
+      <p class="sec-intro">単品でも、組み合わせでも。月額プランの中に含めて「止まらない状態」を維持する形が基本です。</p>
+      <div class="ledger">
+        <div class="row"><span class="no">01</span><div><h3>ホームページ制作・更新代行</h3><p>5ページまでの会社サイトをテンプレベースで制作。公開後のお知らせ・実績・採用情報の更新は月額で代行します。</p></div><div class="amt">98,000円〜<small>制作（税別）</small></div></div>
+        <div class="row"><span class="no">02</span><div><h3>ECサイト制作・商品ページ代行</h3><p>Shopify／BASEの開設、決済・配送設定、商品登録20点まで。売れている商品から、説明文と写真の見せ方を作り込みます。</p></div><div class="amt">148,000円〜<small>制作（税別）</small></div></div>
+        <div class="row"><span class="no">03</span><div><h3>SNS運用代行「Socialt」</h3><p>止まったアカウントの再開専門。企画・文章・画像の整え・投稿・月次レポートまで、月8投稿から。</p></div><div class="amt">月20,000円〜<small>月額（税別）</small></div></div>
+        <div class="row"><span class="no">04</span><div><h3>ブログ・記事制作（SEO／AI検索対応）</h3><p>検索とAI検索の両方に拾われるよう、料金・対象・FAQを構造化した記事を月2本ペースで制作します。</p></div><div class="amt">月50,000円〜<small>スタンダードに含む</small></div></div>
+        <div class="row"><span class="no">05</span><div><h3>公式LINE 導線構築</h3><p>HP・Instagramから来た人を逃がさず、無料診断・現地調査の予約と採用応募へつなぐ公式LINEの導線を設計・構築します。流れ設計書、ステップ配信の文章、リッチメニュー、登録特典の企画、L Messageの設定一式、実機での動作テスト済み納品まで。ツール月額は別途実費です。</p></div><div class="amt">モニター 98,000円<small>通常 148,000円／制作（税別）</small></div></div>
+        <div class="row"><span class="no">06</span><div><h3>Googleマップ・LINE公式の整備</h3><p>店舗向け。ビジネスプロフィールの情報整備、投稿・口コミ返信、LINE公式の開設と配信文の作成を代行します。</p></div><div class="amt">月100,000円〜<small>プレミアムに含む</small></div></div>
+        <div class="row"><span class="no">07</span><div><h3>LP（1ページ）制作</h3><p>採用、キャンペーン、商品ひとつなど、目的を絞った1ページ。文章作成込み、修正2回まで。</p></div><div class="amt">50,000円〜<small>制作（税別）</small></div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="dark">
-  <div class="wrap">
-    <div class="eyebrow reveal">Why Us</div>
-    <h2 class="reveal">選ばれる理由 ― 約束できることだけ書きます</h2>
-    <div class="why">
-      <div class="w reveal"><div class="n">01</div><h3>解約しても、サイトは残る</h3><p>ドメインやShopify／BASEなどのアカウントはお客様名義で作ります。解約時にデータ一式を引き渡すので、「解約したら消える」縛りがありません。</p></div>
-      <div class="w reveal"><div class="n">02</div><h3>全価格を公開。1年の総額まで</h3><p>制作費も月額も、このサイトに全部書いてあります。料金欄には1年目の合計例も出しています。見積もりで釣りません。</p></div>
-      <div class="w reveal"><div class="n">03</div><h3>最低3ヶ月、以降は月単位</h3><p>長期契約で縛りません。3ヶ月経過後は1ヶ月単位で解約でき、違約金もありません。</p></div>
-      <div class="w reveal"><div class="n">04</div><h3>「再開」専門</h3><p>新規の派手な制作会社ではありません。止まったHP・SNS・ECを動かし直すことが専門です。状態に合わせた立て直し順を診断で示します。</p></div>
-      <div class="w reveal"><div class="n">05</div><h3>窓口は本人がひとりで固定</h3><p>診断から制作、月次報告まで担当は同じ人間です。担当交代や下請けへの丸投げはありません。</p></div>
-      <div class="w reveal"><div class="n">06</div><h3>BtoBの「取引の目線」</h3><p>取引先が会社を確認するときに見る点（会社概要・実績・更新日・問い合わせ導線）を診断項目に入れています。デザインだけのサイトにしません。</p></div>
+<section>
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>04</b></div>
+    <div>
+      <h2 class="sec-title">選ばれる理由 ― 約束できることだけ書きます</h2>
+      <div class="why">
+        <div class="item"><span class="no">01</span><h3>解約しても、サイトは残る</h3><p>ドメインやShopify／BASEなどのアカウントはお客様名義で作ります。解約時にデータ一式を引き渡すので、「解約したら消える」縛りがありません。</p></div>
+        <div class="item"><span class="no">02</span><h3>全価格を公開。1年の総額まで</h3><p>制作費も月額も、このサイトに全部書いてあります。料金欄には1年目の合計例も出しています。見積もりで釣りません。</p></div>
+        <div class="item"><span class="no">03</span><h3>最低3ヶ月、以降は月単位</h3><p>長期契約で縛りません。3ヶ月経過後は1ヶ月単位で解約でき、違約金もありません。</p></div>
+        <div class="item"><span class="no">04</span><h3>「再開」専門</h3><p>新規の派手な制作会社ではありません。止まったHP・SNS・ECを動かし直すことが専門です。状態に合わせた立て直し順を診断で示します。</p></div>
+        <div class="item"><span class="no">05</span><h3>窓口は本人がひとりで固定</h3><p>診断から制作、月次報告まで担当は同じ人間です。担当交代や下請けへの丸投げはありません。</p></div>
+        <div class="item"><span class="no">06</span><h3>BtoBの「取引の目線」</h3><p>取引先が会社を確認するときに見る点（会社概要・実績・更新日・問い合わせ導線）を診断項目に入れています。デザインだけのサイトにしません。</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="pricing" class="white">
-  <div class="wrap">
-    <div class="eyebrow reveal">Pricing</div>
-    <h2 class="reveal">料金 ― 制作費と月額の2階建て</h2>
-    <p class="lead-c reveal">すべて税別。プラットフォーム利用料・決済手数料・広告費は実費としてお客様のご負担です。</p>
-    <table class="fee reveal">
-      <tr><th>LP制作（1ページ）</th><td class="amt">50,000円</td><td>文章作成込み・修正2回まで・目安7日<br><a href="https://buy.stripe.com/14A5kD6pP9Rh1M79zV18c0f" target="_blank" rel="noopener">着手金のお支払い（25,000円・税別）</a>／<a href="https://buy.stripe.com/14AdR96pP3sT2Qb27t18c0g" target="_blank" rel="noopener">納品時のお支払い（25,000円・税別）</a></td></tr>
-      <tr><th>ホームページ制作</th><td class="amt">98,000円</td><td>5ページまで・テンプレベース・フォーム付き・目安14日<br><a href="https://buy.stripe.com/5kQ28r4hH6F5fCX4fB18c0h" target="_blank" rel="noopener">着手金のお支払い（49,000円・税別）</a>／<a href="https://buy.stripe.com/aFa8wP5lL9Rh2QbeUf18c0i" target="_blank" rel="noopener">納品時のお支払い（49,000円・税別）</a></td></tr>
-      <tr><th>公式LINE 導線構築</th><td class="amt">モニター 98,000円／通常 148,000円</td><td>モニターは先着3社・事例公開（業種・数字のみ）への協力が条件。設計書を確認してから構築し、実機テスト済みで納品。目安1〜2ヶ月・ツール月額は別途実費</td></tr>
-      <tr><th>ECサイト制作</th><td class="amt">148,000円</td><td>Shopify／BASE・商品登録20点まで・決済／配送設定込み・目安21日<br><a href="https://buy.stripe.com/9B64gz5lL8NdcqLh2n18c0j" target="_blank" rel="noopener">着手金のお支払い（74,000円・税別）</a>／<a href="https://buy.stripe.com/fZudR97tTd3t2Qb27t18c0k" target="_blank" rel="noopener">納品時のお支払い（74,000円・税別）</a></td></tr>
-      <tr><th>EC＋HPセット</th><td class="amt">198,000円</td><td>同一素材で2点制作<br><a href="https://buy.stripe.com/28EfZh9C15B1eyT13p18c0l" target="_blank" rel="noopener">着手金のお支払い（99,000円・税別）</a>／<a href="https://buy.stripe.com/3cI14n01r4wX62ndQb18c0m" target="_blank" rel="noopener">納品時のお支払い（99,000円・税別）</a></td></tr>
-    </table>
-    <div class="plans">
-      <div class="plan reveal"><h3>ライト</h3><div class="price">20,000円<small>／月（税別・最低3ヶ月）</small></div>
-        <ul><li>SNS月8投稿（Socialt）または HP／EC更新のどちらか1系統</li><li>月次レポート1枚</li><li>チャット相談（営業日48時間以内に返信）</li></ul>
-        <a class="btn sm" href="#diagnosis">このプランで診断する</a> <a class="btn sm" href="https://buy.stripe.com/9B69ATeWl5B18avcM718c0n" target="_blank" rel="noopener">このプランで申し込む（月20,000円・税別）</a></div>
-      <div class="plan hot reveal"><span class="pop">おすすめ</span><h3>スタンダード</h3><div class="price">50,000円<small>／月（税別・最低3ヶ月）</small></div>
-        <ul><li>SNS運用＋HP／EC更新の両方</li><li>ブログ・記事 1本／月</li><li>月1回 30分のオンライン打ち合わせ</li><li>月次レポート＋改善提案</li></ul>
-        <a class="btn sm" href="#diagnosis">このプランで診断する</a> <a class="btn sm" href="https://buy.stripe.com/bJe7sLeWl4wX62nfYj18c0o" target="_blank" rel="noopener">このプランで申し込む（月50,000円・税別）</a></div>
-      <div class="plan reveal"><h3>プレミアム</h3><div class="price">100,000円<small>／月（税別・最低3ヶ月）</small></div>
-        <ul><li>SNS＋EC＋LINE／マップ整備まで一式</li><li>ブログ・記事 2本／月</li><li>月1回 数字レビュー会議</li><li>優先対応・当日中の軽微修正</li></ul>
-        <a class="btn sm" href="#diagnosis">このプランで診断する</a> <a class="btn sm" href="https://buy.stripe.com/28EfZh29z7J9gH113p18c0p" target="_blank" rel="noopener">このプランで申し込む（月100,000円・税別）</a></div>
+<section id="pricing">
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>05</b></div>
+    <div>
+      <h2 class="sec-title">料金 ― 制作費と月額の2階建て</h2>
+      <p class="sec-intro">すべて税別。プラットフォーム利用料・決済手数料・広告費は実費としてお客様のご負担です。</p>
+      <table class="fee">
+        <tr><th>LP制作（1ページ）</th><td class="price">50,000円</td><td>文章作成込み・修正2回まで・目安7日<br><a href="https://buy.stripe.com/14A5kD6pP9Rh1M79zV18c0f" target="_blank" rel="noopener">着手金のお支払い（25,000円・税別）</a>／<a href="https://buy.stripe.com/14AdR96pP3sT2Qb27t18c0g" target="_blank" rel="noopener">納品時のお支払い（25,000円・税別）</a></td></tr>
+        <tr><th>ホームページ制作</th><td class="price">98,000円</td><td>5ページまで・テンプレベース・フォーム付き・目安14日<br><a href="https://buy.stripe.com/5kQ28r4hH6F5fCX4fB18c0h" target="_blank" rel="noopener">着手金のお支払い（49,000円・税別）</a>／<a href="https://buy.stripe.com/aFa8wP5lL9Rh2QbeUf18c0i" target="_blank" rel="noopener">納品時のお支払い（49,000円・税別）</a></td></tr>
+        <tr><th>公式LINE 導線構築</th><td class="price">モニター 98,000円／通常 148,000円</td><td>モニターは先着3社・事例公開（業種・数字のみ）への協力が条件。設計書を確認してから構築し、実機テスト済みで納品。目安1〜2ヶ月・ツール月額は別途実費</td></tr>
+        <tr><th>ECサイト制作</th><td class="price">148,000円</td><td>Shopify／BASE・商品登録20点まで・決済／配送設定込み・目安21日<br><a href="https://buy.stripe.com/9B64gz5lL8NdcqLh2n18c0j" target="_blank" rel="noopener">着手金のお支払い（74,000円・税別）</a>／<a href="https://buy.stripe.com/fZudR97tTd3t2Qb27t18c0k" target="_blank" rel="noopener">納品時のお支払い（74,000円・税別）</a></td></tr>
+        <tr><th>EC＋HPセット</th><td class="price">198,000円</td><td>同一素材で2点制作<br><a href="https://buy.stripe.com/28EfZh9C15B1eyT13p18c0l" target="_blank" rel="noopener">着手金のお支払い（99,000円・税別）</a>／<a href="https://buy.stripe.com/3cI14n01r4wX62ndQb18c0m" target="_blank" rel="noopener">納品時のお支払い（99,000円・税別）</a></td></tr>
+      </table>
+      <div class="plans">
+        <div class="plan"><h3>ライト</h3><div class="p">20,000円<small>／月（税別・最低3ヶ月）</small></div>
+          <ul><li>SNS月8投稿（Socialt）または HP／EC更新のどちらか1系統</li><li>月次レポート1枚</li><li>チャット相談（営業日48時間以内に返信）</li></ul>
+          <div class="plan-cta"><a class="btn" href="#diagnosis">このプランで診断する</a><a class="apply" href="https://buy.stripe.com/9B69ATeWl5B18avcM718c0n" target="_blank" rel="noopener">このプランで申し込む（月20,000円・税別）</a></div></div>
+        <div class="plan"><span class="tag">おすすめ</span><h3>スタンダード</h3><div class="p">50,000円<small>／月（税別・最低3ヶ月）</small></div>
+          <ul><li>SNS運用＋HP／EC更新の両方</li><li>ブログ・記事 1本／月</li><li>月1回 30分のオンライン打ち合わせ</li><li>月次レポート＋改善提案</li></ul>
+          <div class="plan-cta"><a class="btn" href="#diagnosis">このプランで診断する</a><a class="apply" href="https://buy.stripe.com/bJe7sLeWl4wX62nfYj18c0o" target="_blank" rel="noopener">このプランで申し込む（月50,000円・税別）</a></div></div>
+        <div class="plan"><h3>プレミアム</h3><div class="p">100,000円<small>／月（税別・最低3ヶ月）</small></div>
+          <ul><li>SNS＋EC＋LINE／マップ整備まで一式</li><li>ブログ・記事 2本／月</li><li>月1回 数字レビュー会議</li><li>優先対応・当日中の軽微修正</li></ul>
+          <div class="plan-cta"><a class="btn" href="#diagnosis">このプランで診断する</a><a class="apply" href="https://buy.stripe.com/28EfZh29z7J9gH113p18c0p" target="_blank" rel="noopener">このプランで申し込む（月100,000円・税別）</a></div></div>
+      </div>
+      <div class="total"><b>1年目の総額の例（ホームページ制作＋ライトの場合）：</b>制作 98,000円 ＋ 月額 20,000円 × 12ヶ月 ＝ <b>338,000円（税別）</b>。これにドメイン・サーバー等の実費（年1〜2万円程度が目安）が加わります。</div>
+      <p class="terms">支払いは着手50%／納品50%の分割可。モニター（各入口3社）は製作費半額＋月額の同時開始＋事例公開（業種・地域・数字のみ、社名は都度許可）が条件です。月額6ヶ月セットの場合は製作費30%引き。制作単体の値引きは行いません。<br>
+      <b>向いていない会社もあります：</b>まだ売上や問い合わせの実績がなく、ECで売る商品自体が固まっていない段階では、EC制作はお勧めしません。先にHP／LPで受け皿を作る順番を診断でお伝えします。</p>
+      <p class="free-web-note">制作費を抑えて始めたい場合は、<a href="free-web/">制作費0円・月9,800円からの保守プラン</a>もあります。</p>
     </div>
-    <div class="note-box reveal"><b>1年目の総額の例（ホームページ制作＋ライトの場合）：</b>制作 98,000円 ＋ 月額 20,000円 × 12ヶ月 ＝ <b>338,000円（税別）</b>。これにドメイン・サーバー等の実費（年1〜2万円程度が目安）が加わります。<br>
-    支払いは着手50%／納品50%の分割可。モニター（各入口3社）は製作費半額＋月額の同時開始＋事例公開（業種・地域・数字のみ、社名は都度許可）が条件です。月額6ヶ月セットの場合は製作費30%引き。制作単体の値引きは行いません。<br>
-    <b>向いていない会社もあります：</b>まだ売上や問い合わせの実績がなく、ECで売る商品自体が固まっていない段階では、EC制作はお勧めしません。先にHP／LPで受け皿を作る順番を診断でお伝えします。</div>
   </div>
 </section>
 
 <section id="flow">
-  <div class="wrap">
-    <div class="eyebrow reveal">Flow</div>
-    <h2 class="reveal">進め方</h2>
-    <div class="flow">
-      <div class="step reveal"><span class="num">STEP 1</span><h3>無料診断</h3><p>HP／EC／SNSの状態を1枚のレポートに。48時間以内に送ります。売り込みの電話はしません。</p></div>
-      <div class="step reveal"><span class="num">STEP 2</span><h3>提案とお見積もり</h3><p>必要なものだけを、総額が見える形で。合わなければここで終わって構いません。</p></div>
-      <div class="step reveal"><span class="num">STEP 3</span><h3>制作・再開の準備</h3><p>サイト制作やアカウント整備。納期の目安はLP7日／HP14日／EC21日です。</p></div>
-      <div class="step reveal"><span class="num">STEP 4</span><h3>運用開始</h3><p>投稿・更新を開始。以後は月次レポートと改善提案で「止まらない状態」を維持します。</p></div>
-    </div>
-    <div class="card reveal" style="margin-top:26px">
-      <h3>AI検索で「紹介される会社」になる作りにしています</h3>
-      <p>ChatGPTなどのAI検索は、料金・対象・条件が文章で明記されたページを拾って紹介します。このサイト自体、定義文・料金表・FAQ・対象条件をすべてテキストで構造化して作っています。納品するお客様のサイトも、同じ作りで制作します。「AIに聞いたら自社が出てきた」という状態は、偶然ではなくページの作りで決まります。</p>
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>06</b></div>
+    <div>
+      <h2 class="sec-title">進め方</h2>
+      <ol class="flow">
+        <li><span class="st">STEP 1</span><div><h3>無料診断</h3><p>HP／EC／SNSの状態を1枚のレポートに。48時間以内に送ります。売り込みの電話はしません。</p></div></li>
+        <li><span class="st">STEP 2</span><div><h3>提案とお見積もり</h3><p>必要なものだけを、総額が見える形で。合わなければここで終わって構いません。</p></div></li>
+        <li><span class="st">STEP 3</span><div><h3>制作・再開の準備</h3><p>サイト制作やアカウント整備。納期の目安はLP7日／HP14日／EC21日です。</p></div></li>
+        <li><span class="st">STEP 4</span><div><h3>運用開始</h3><p>投稿・更新を開始。以後は月次レポートと改善提案で「止まらない状態」を維持します。</p></div></li>
+      </ol>
+      <div class="ai-note">
+        <h3>AI検索で「紹介される会社」になる作りにしています</h3>
+        <p>ChatGPTなどのAI検索は、料金・対象・条件が文章で明記されたページを拾って紹介します。このサイト自体、定義文・料金表・FAQ・対象条件をすべてテキストで構造化して作っています。納品するお客様のサイトも、同じ作りで制作します。「AIに聞いたら自社が出てきた」という状態は、偶然ではなくページの作りで決まります。</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="white">
-  <div class="wrap">
-    <div class="eyebrow reveal">Blog</div>
-    <h2 class="reveal">ブログ ― 実例と数字で書きます</h2>
-    <p class="lead-c reveal">月2本ペースで更新します。すべての記事の最後に、無料診断へのご案内を置いています。</p>
-    <div class="posts">
-      <a class="post reveal" href="blog/homepage-3points/"><div class="thumb img-hero"><span class="cat">BtoB向け</span></div><div class="body"><h3>ホームページを更新できない会社が、まず直す3か所</h3><div class="date">2026年11月9日</div></div></a>
-      <a class="post reveal" href="blog/"><div class="thumb img-ec"><span class="cat">店舗・EC向け</span></div><div class="body"><h3>EC制作の費用相場と、BASE／Shopifyの選び分け</h3><div class="date">近日公開</div><div class="soon">記事を準備中です</div></div></a>
-      <a class="post reveal" href="blog/"><div class="thumb img-shop"><span class="cat">実演記録</span></div><div class="body"><h3>自分の革小物ECを作る過程と数字を公開します</h3><div class="date">近日公開</div><div class="soon">記事を準備中です</div></div></a>
+<section id="blog">
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>07</b></div>
+    <div>
+      <h2 class="sec-title">ブログ ― 実例と数字で書きます</h2>
+      <p class="sec-intro">月2本ペースで更新します。すべての記事の最後に、無料診断へのご案内を置いています。</p>
+      <div class="posts">
+        <a class="post" href="blog/homepage-3points/"><span class="date">2026年11月9日</span><span class="cat">BtoB向け</span><h3>ホームページを更新できない会社が、まず直す3か所</h3></a>
+        <a class="post" href="blog/ec-ryokin-base-shopify/"><span class="cat">店舗・EC向け</span><h3>ECサイト制作の費用と、BASE／Shopifyの選び分け</h3></a>
+        <a class="post" href="blog/sns-unyo-daiko-hiyou-souba/"><span class="cat">SNS運用</span><h3>SNS運用代行の費用相場と、月2万円でできる範囲</h3></a>
+      </div>
+      <p class="blog-more"><a href="blog/">ブログ一覧を見る →</a></p>
     </div>
-    <p style="margin-top:22px"><a href="blog/"><b>ブログ一覧を見る →</b></a></p>
   </div>
 </section>
 
 <section id="faq">
-  <div class="wrap">
-    <div class="eyebrow reveal">FAQ</div>
-    <h2 class="reveal">よくある質問</h2>
-    <details><summary>本当に月2万円で運用まで含まれるのですか</summary><p>ライトプラン（月20,000円・税別）は「SNS月8投稿」または「HP／ECの更新」のどちらか1系統と、月次レポート1枚までです。両方必要な場合はスタンダード（月50,000円）になります。範囲を絞る代わりに、価格と内容をすべて公開しています。</p></details>
-    <details><summary>解約したらサイトはどうなりますか</summary><p>残ります。ドメインや各種アカウントはお客様名義で作成し、解約時にはデータ一式を引き渡します。最低契約は3ヶ月で、以降は1ヶ月単位・違約金なしです。</p></details>
-    <details><summary>実績はありますか</summary><p>この事業は立ち上げ直後のため、受注実績はまだありません。その代わり、料金・条件・進め方をすべて公開し、無料診断とモニター制度（各入口3社）で最初の事例を一緒に作るところから始めています。架空の実績や数字は載せません。</p></details>
-    <details><summary>無料診断では何が分かりますか</summary><p>現在のHP／EC／SNSについて「直す順番」と「やらなくていいこと」を1枚にまとめます。その内容はご自身で直していただいて構いません。診断を受けたからといって契約の義務はありません。</p></details>
-    <details><summary>写真や文章を用意する余裕がありません</summary><p>文章はこちらで作成します。写真は既存のものやスマホ撮影で足りる範囲から始め、不足分は進めながら整えます。素材が揃わないことを理由に止まる作りにはしません。</p></details>
-    <details><summary>副業でやっているのですか。続けてくれますか</summary><p>はい、運営者は本業を持ちながら個人で運営しています。その分、受注は「止まらない運用」が回る範囲に絞り、月次レポートと連絡の取りやすさで継続性をお見せします。体調等の理由で継続が難しくなる場合は、データ一式の引き渡しを含め、事前にご相談します。</p></details>
-  </div>
-</section>
-
-<section id="about" class="white">
-  <div class="wrap">
-    <div class="eyebrow reveal">Operator</div>
-    <h2 class="reveal">運営者について</h2>
-    <div class="cards2">
-      <div class="card reveal"><h3>nao（フリーランス／屋号なし）</h3>
-      <p>本業は総合商社で国内取引の実務に携わり、副業として中小企業向けのAI活用支援も行っています。この事業では「作って終わり」にせず、月々の運用まで一人で担当します。大きな制作会社のような体制はありませんが、その分、窓口が変わらず、価格と条件をすべて表に出す運営をします。</p></div>
-      <div class="card reveal"><h3>運営の方針</h3>
-      <ul><li>架空の実績・成果保証は出しません</li><li>料金は総額が見える形でのみ提案します</li><li>アカウントとデータはお客様のものとして扱います</li><li>向いていない場合は、理由を添えてお断りします</li></ul></div>
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>08</b></div>
+    <div>
+      <h2 class="sec-title">よくある質問</h2>
+      <div class="faq">
+        <details><summary>本当に月2万円で運用まで含まれるのですか</summary><p class="a">ライトプラン（月20,000円・税別）は「SNS月8投稿」または「HP／ECの更新」のどちらか1系統と、月次レポート1枚までです。両方必要な場合はスタンダード（月50,000円）になります。範囲を絞る代わりに、価格と内容をすべて公開しています。</p></details>
+        <details><summary>解約したらサイトはどうなりますか</summary><p class="a">残ります。ドメインや各種アカウントはお客様名義で作成し、解約時にはデータ一式を引き渡します。最低契約は3ヶ月で、以降は1ヶ月単位・違約金なしです。</p></details>
+        <details><summary>実績はありますか</summary><p class="a">この事業は立ち上げ直後のため、受注実績はまだありません。その代わり、料金・条件・進め方をすべて公開し、無料診断とモニター制度（各入口3社）で最初の事例を一緒に作るところから始めています。架空の実績や数字は載せません。</p></details>
+        <details><summary>無料診断では何が分かりますか</summary><p class="a">現在のHP／EC／SNSについて「直す順番」と「やらなくていいこと」を1枚にまとめます。その内容はご自身で直していただいて構いません。診断を受けたからといって契約の義務はありません。</p></details>
+        <details><summary>写真や文章を用意する余裕がありません</summary><p class="a">文章はこちらで作成します。写真は既存のものやスマホ撮影で足りる範囲から始め、不足分は進めながら整えます。素材が揃わないことを理由に止まる作りにはしません。</p></details>
+        <details><summary>副業でやっているのですか。続けてくれますか</summary><p class="a">はい、運営者は本業を持ちながら個人で運営しています。その分、受注は「止まらない運用」が回る範囲に絞り、月次レポートと連絡の取りやすさで継続性をお見せします。体調等の理由で継続が難しくなる場合は、データ一式の引き渡しを含め、事前にご相談します。</p></details>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="diagnosis"><div class="wrap">
-  <div class="diag reveal">
-    <div class="eyebrow">Free Diagnosis</div>
+<section id="about">
+  <div class="wrap sec-grid">
+    <div class="sec-label">SECTION<b>09</b></div>
+    <div class="operator">
+      <h2 class="sec-title">運営者について</h2>
+      <p><b style="color:var(--navy)">nao（フリーランス／屋号なし）</b> ― 本業は総合商社で国内取引の実務に携わり、副業として中小企業向けのAI活用支援も行っています。この事業では「作って終わり」にせず、月々の運用まで一人で担当します。大きな制作会社のような体制はありませんが、その分、窓口が変わらず、価格と条件をすべて表に出す運営をします。</p>
+      <ul>
+        <li>架空の実績・成果保証は出しません</li>
+        <li>料金は総額が見える形でのみ提案します</li>
+        <li>アカウントとデータはお客様のものとして扱います</li>
+        <li>向いていない場合は、理由を添えてお断りします</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="final" id="diagnosis">
+  <div class="wrap">
     <h2>まずは無料診断から</h2>
     <p>HP／EC／SNSのいずれか（複数可）のURLをお送りください。状態と「直す順番」を1枚のレポートにまとめ、48時間以内にお送りします。売り込みの電話はしません。診断の内容はご自身で直していただいて構いません。ログイン情報をお聞きすることはありません。</p>
+    <div class="form-wrap">
     <form id="diag-form">
       <label>会社名・店舗名 <span>（必須）</span></label>
       <input type="text" name="company" required placeholder="例：○○工業株式会社">
@@ -336,17 +538,18 @@
       </select>
       <label>気になっていること <span>（任意）</span></label>
       <textarea name="concern" rows="3" placeholder="例：HPが古く、SNSは半年止まっている"></textarea>
-      <button class="btn gold" type="submit" style="width:100%;margin-top:20px;font-size:17px">無料診断を申し込む</button>
+      <button class="btn light" type="submit">無料診断を申し込む</button>
       <p id="form-status"></p>
     </form>
+    </div>
   </div>
-</div></section>
+</div>
 
 <footer>
   <div class="wrap">
     <div class="cols">
       <div>
-        <span class="brand-name" style="font-size:18px;font-weight:900">nao</span>
+        <span class="brand-name">nao</span>
         <p style="margin-top:10px">中小企業のホームページ・EC・SNS運用支援。<br>止まったウェブを、月額で動かし直します。</p>
       </div>
       <div>
@@ -355,14 +558,14 @@
         <a href="shop-ec/">店舗・EC向け</a>
         <a href="sns/">SNS運用代行「Socialt」</a>
         <a href="blog/">ブログ</a>
-        <a href="index.html#pricing">料金</a>
+        <a href="#pricing">料金</a>
       </div>
       <div>
         <h4>ご案内</h4>
-        <a href="index.html#flow">進め方</a>
-        <a href="index.html#faq">よくある質問</a>
-        <a href="index.html#about">運営者について</a>
-        <a href="index.html#diagnosis">無料診断を受ける</a>
+        <a href="#flow">進め方</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#about">運営者について</a>
+        <a href="#diagnosis">無料診断を受ける</a>
       </div>
     </div>
     <div class="tokusho">
